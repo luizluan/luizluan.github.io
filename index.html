@@ -8,7 +8,7 @@
     <title>Luiz Luan | Full-stack software developer</title>
     <meta
       name="description"
-      content="Personal site of Luiz Luan, a full-stack software developer. Projects: LuanUI, components for five frameworks, and Pool Up, a Windows game rebuilt from its executable."
+      content="Luiz Luan, full-stack software developer. I'm building LuanUI, a component library for five frameworks, and rebuilding Pool Up, an old Windows game, from its .exe."
     />
     <link rel="canonical" href="https://luizluan.github.io/" />
     <meta property="og:type" content="website" />
@@ -16,7 +16,7 @@
     <meta property="og:title" content="Luiz Luan | Full-stack software developer" />
     <meta
       property="og:description"
-      content="Building things for the web, and rebuilding an old Windows game from its executable."
+      content="Building things for the web, and rebuilding an old Windows pool game from its .exe."
     />
     <meta property="og:image" content="https://luizluan.github.io/images/share.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -73,9 +73,8 @@
           </p>
           <div>
             <p data-text="hero.lead">
-              I have been at it since 2016, mostly with C#, .NET, SQL Server and Angular. On my own
-              time I build a component library and bring an old Windows game back from its
-              executable.
+              I've been doing this since 2016, mostly with C#, .NET, SQL Server and Angular. In my
+              spare time I'm building a component library and bringing an old Windows game back.
             </p>
             <p class="actions">
               <a class="link" href="https://github.com/luizluan">GitHub</a>
@@ -95,7 +94,7 @@
           >
           <a class="to-pool" href="#pool-up"
             ><strong>Pool Up</strong>
-            <span data-text="index.pool">A Windows game, rebuilt from its executable</span></a
+            <span data-text="index.pool">An old Windows pool game</span></a
           >
         </div>
 
@@ -104,17 +103,17 @@
             <header>
               <h3>LuanUI</h3>
               <p class="statement" data-text="luanui.summary">
-                Interface components, written once and compiled for five frameworks.
+                UI components you write once and use in five frameworks.
               </p>
             </header>
 
             <div class="demo">
               <div>
-                <h4 data-text="demo.title">Try it: this is the real component</h4>
+                <h4 data-text="demo.title">Try it out</h4>
                 <label for="demo" data-text="demo.label">Starts at</label>
                 <div class="field"><lu-date-time-input input-id="demo"></lu-date-time-input></div>
                 <fieldset>
-                  <legend data-text="demo.zone">Deliver the value in</legend>
+                  <legend data-text="demo.zone">Send the value as</legend>
                   <label><input type="radio" name="zone" value="UTC" checked /> UTC</label>
                   <label
                     ><input type="radio" name="zone" value="local" />
@@ -122,12 +121,12 @@
                   >
                 </fieldset>
                 <p class="received">
-                  <span data-text="demo.received">Your code receives</span>
+                  <span data-text="demo.received">What your code gets</span>
                   <output for="demo">2027-01-05T17:30:00Z</output>
                 </p>
               </div>
               <div>
-                <h4 data-text="demo.react">The same field in React</h4>
+                <h4 data-text="demo.react">In React</h4>
                 <pre tabindex="0"><code>&lt;DateTimeInput
   value={startsAt}
   picker={calendar()}
@@ -158,21 +157,21 @@
               </div>
               <div class="prose">
                 <p data-text="luanui.what">
-                  An open source library with a single source for Angular, React, Vue, Svelte and
-                  Web Components. It only builds what the browser does not already do well, starting
-                  with dates.
+                  It's an open source library for Angular, React, Vue, Svelte and Web Components,
+                  all from the same code. I started with dates because they're the most annoying
+                  part of any form.
                 </p>
-                <h4 data-text="challenge">The hard part</h4>
+                <h4 data-text="challenge">What gave me trouble</h4>
                 <p data-text="luanui.how">
-                  Five frameworks do not behave alike, and a date is easy to get wrong. The same
-                  scenarios run in all five and in three browser engines, and time zones are never
-                  guessed: you say how a value arrives, how it is shown and how it leaves.
+                  Every framework has its quirks, so the same tests run on all five, in Chrome,
+                  Firefox and Safari's engine. Time zones were the other headache. You pick whether
+                  the value goes out in UTC or in local time.
                 </p>
                 <h4 data-text="built">Built with</h4>
                 <p>TypeScript, Mitosis, Vite, Vitest, Playwright</p>
-                <h4 data-text="state">Where it stands</h4>
+                <h4 data-text="state">Where it's at</h4>
                 <p data-text="luanui.status">
-                  Early days. The date and the date and time inputs work, and are not on npm yet.
+                  It's still early. The date and date-time inputs work, but they're not on npm yet.
                 </p>
                 <p class="actions">
                   <a class="button" href="https://luanui.github.io/" data-text="luanui.try"
@@ -192,7 +191,7 @@
             <header>
               <h3>Pool Up</h3>
               <p class="statement" data-text="pool.summary">
-                An old Windows game, rebuilt from its executable.
+                An old Windows pool game I'm rebuilding from the .exe.
               </p>
             </header>
             <div class="story">
@@ -206,16 +205,15 @@
               />
               <div class="prose">
                 <p data-text="pool.what">
-                  Pool 'm Up is an old freeware pool game for Windows. I am recovering it from the
-                  original x86 executable and rewriting it as a single C++20 core that compiles for
-                  Windows and, through WebAssembly, for the browser.
+                  Pool 'm Up is an old freeware game. I'm taking the original .exe apart and
+                  rewriting it in C++20, so the same code runs on Windows and in the browser.
                 </p>
                 <h4 data-text="built">Built with</h4>
                 <p>C++20, WebAssembly, Emscripten, CMake, Ghidra</p>
-                <h4 data-text="state">Where it stands</h4>
+                <h4 data-text="state">Where it's at</h4>
                 <p data-text="pool.status">
-                  The prototype is playable. The recovered physics and rules have tests, but still
-                  have to be compared side by side with the original.
+                  You can already play the prototype. The physics and rules I recovered have tests,
+                  but I still need to compare them with the original game.
                 </p>
                 <p class="actions">
                   <a class="button" href="https://luizluan.github.io/pool-up/" data-text="pool.play"
@@ -226,49 +224,48 @@
                   >
                 </p>
                 <p class="note" data-text="pool.copy">
-                  The game itself is not included: you load your own copy, and it stays on your
+                  The game isn't included. You need your own copy, and it never leaves your
                   computer.
                 </p>
               </div>
             </div>
             <ol class="challenges">
               <li>
-                <h4 data-text="pool.find.title">Finding the game in the binary</h4>
+                <h4 data-text="pool.find.title">Finding the game code</h4>
                 <p data-text="pool.find.text">
-                  Ghidra exported 2,261 functions. By a first estimate, about two thirds are the C
-                  runtime and MFC. A catalogue separates what has to be ported from what a standard
-                  library already does.
+                  Ghidra gave me 2,261 functions. Roughly two thirds look like the C runtime and
+                  MFC, so I keep a list of what's really the game and what I can skip.
                 </p>
               </li>
               <li>
-                <h4 data-text="pool.format.title">Reading its file format</h4>
+                <h4 data-text="pool.format.title">Opening the game files</h4>
                 <p data-text="pool.format.text">
-                  Images, palettes, masks and sound live in the game's own archive. The new reader
-                  is tested against hashes of the original pixels and audio.
+                  The images, palettes and sounds are all packed in one file, in a format of its
+                  own. The port has its own reader, tested against the original pixels and audio.
                 </p>
               </li>
               <li>
-                <h4 data-text="pool.maths.title">Keeping the old arithmetic</h4>
+                <h4 data-text="pool.maths.title">Getting the maths right</h4>
                 <p data-text="pool.maths.text">
-                  The original counts on x87 floating point. Collisions, friction and the cue, which
-                  is rotated in three shear passes, keep the address of the original function next
-                  to the new code.
+                  The game does its maths in x87 floating point, and small rounding differences add
+                  up. The ported functions keep the address of the original in a comment, so I can
+                  go back and check.
                 </p>
               </li>
             </ol>
             <figure class="compare">
               <figcaption data-text="pool.compare">
-                One recovered function: it turns the force on a ball into velocity. Point at a line,
-                or tap it, to see its pair.
+                This one turns the force on a ball into velocity. Hover or tap a line to see its
+                match.
               </figcaption>
               <div>
-                <h4 data-text="pool.before">Recovered from the executable, at 0x415710</h4>
+                <h4 data-text="pool.before">From the .exe, at 0x415710</h4>
                 <pre tabindex="0"><code><span data-line="1">fVar1 = dt * this+0x10;</span>
 <span data-line="2">vel.x = force.x * fVar1 + vel.x;</span>
 <span data-line="3">vel.y = fVar1 * force.y + vel.y;</span></code></pre>
               </div>
               <div>
-                <h4 data-text="pool.after">In the port, C++20</h4>
+                <h4 data-text="pool.after">In C++20</h4>
                 <pre tabindex="0"><code>void Ball::integrate_velocity(float dt) noexcept {
 <span data-line="1">  const float factor = dt * inverse_mass;</span>
 <span data-line="2">  velocity.x = static_cast&lt;float&gt;(
@@ -285,18 +282,17 @@
       <section class="experience wrap" id="experience">
         <h2 data-text="experience.title">Experience</h2>
         <p class="statement" data-text="experience.statement">
-          About ten years of full-stack work, mostly on systems other people's work depends on.
+          About ten years as a full-stack developer, mostly on business systems.
         </p>
         <div class="prose">
           <p data-text="experience.where">
-            Medical scheduling, tax platforms and marketplaces, and corporate web systems, including
-            software that issues Brazilian electronic tax documents. Some of it was new, some of it
-            was legacy code.
+            I've worked on medical scheduling, tax platforms and marketplaces, and corporate web
+            systems. That includes software that issues Brazilian electronic invoices. Some of it
+            was new, some of it was legacy.
           </p>
           <p data-text="experience.how">
-            What runs through all of it is making the pieces fit: a table, an API and a screen that
-            agree about the same value. I have also coordinated technical work along the way,
-            without giving up writing code.
+            I usually work on the whole thing: database, API and screen. I've worked with teams from
+            several countries, and I've coordinated technical work too, but I still write code.
           </p>
         </div>
       </section>
@@ -330,12 +326,11 @@
         </p>
         <div class="prose">
           <p data-text="about.why">
-            That is how I ended up rebuilding a pool game one function at a time, and how a date
-            field turned into a library. What keeps me interested is the problem nobody can explain
-            yet: reading unfamiliar code, finding the actual cause and changing it without breaking
-            what already works.
+            That's pretty much how the pool game started. LuanUI began as a date field and kept
+            growing. I also enjoy bugs that make no sense at first, and reading old code until they
+            do.
           </p>
-          <p data-text="about.base">I live in Brazil and have a degree in Computer Science.</p>
+          <p data-text="about.base">I live in Brazil and studied Computer Science.</p>
         </div>
       </section>
 
@@ -343,11 +338,11 @@
         <h2 data-text="contact.title">Up for a chat?</h2>
         <div>
           <p data-text="contact.text">
-            About software, one of these projects or a bug that makes no sense. No strings attached.
+            If you want to talk about software or ask about one of the projects, drop me a message.
           </p>
           <p class="actions">
             <a class="link" href="https://www.linkedin.com/in/luizluan/" data-text="contact.write"
-              >Write to me on LinkedIn</a
+              >Message me on LinkedIn</a
             >
           </p>
         </div>
