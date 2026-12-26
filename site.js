@@ -3,11 +3,7 @@
 
 const page = document.documentElement;
 
-/* One value through the four layers ------------------------------------------------------ */
-
-const layers = Object.fromEntries(
-  [...document.querySelectorAll('[data-value]')].map((item) => [item.dataset.value, item]),
-);
+/* The live LuanUI field ----------------------------------------------------------------- */
 
 /** The next weekday at 14:30, on the clock of the visitor, as UTC text. */
 function nextAppointment() {
@@ -18,37 +14,47 @@ function nextAppointment() {
   return date.toISOString().replace('.000', '');
 }
 
-/** Writes the UTC text as each layer shows it. From the interface back to the database. */
-function trace(value) {
-  const time = value.slice(0, 16).replace('T', ' ');
-  const texts = {
-    json: value ? `"${value}"` : 'null',
-    csharp: value ? `${time} +00:00` : 'null',
-    sql: value ? time : 'NULL',
-  };
-  Object.entries(texts).forEach(([name, text], step) => {
-    const item = layers[name];
-    item.textContent = text;
-    item.classList.remove('moved');
-    void item.offsetWidth; // starts the animation again
-    item.style.animationDelay = `${step * 140}ms`;
-    item.classList.add('moved');
-  });
+/** The same moment as the clock of the visitor reads it, with the offset. */
+function withOffset(value) {
+  const date = new Date(value);
+  const minutes = -date.getTimezoneOffset();
+  const pair = (number) => String(Math.floor(number)).padStart(2, '0');
+  const offset = `${minutes < 0 ? '-' : '+'}${pair(Math.abs(minutes) / 60)}:${pair(Math.abs(minutes) % 60)}`;
+  return new Date(date.getTime() + minutes * 60000).toISOString().slice(0, 19) + offset;
 }
 
 async function startField() {
   const { byDevice, calendar, wheels } = await import('./luanui.js');
   const input = document.querySelector('lu-date-time-input');
-  const value = nextAppointment();
-  input.inputId = 'moment';
-  input.value = value;
+  const output = document.querySelector('.received output');
+  let moment = nextAppointment();
+  const show = () => {
+    output.textContent = moment || 'null';
+  };
+
+  input.inputId = 'demo';
+  input.value = moment;
   input.locale = page.lang;
   input.picker = byDevice(wheels(), calendar());
-  input.onValueChange = (change) => trace(change.value || '');
-  document.getElementById('zone').textContent = Intl.DateTimeFormat()
-    .resolvedOptions()
-    .timeZone.replaceAll('_', ' ');
-  trace(value);
+  input.onValueChange = (change) => {
+    moment = change.value || '';
+    show();
+  };
+
+  // The visitor chooses how the value leaves.
+  const choose = (zone) => {
+    input.outputZone = zone;
+    document.getElementById('zone-option').textContent = zone;
+    if (moment) {
+      const utc = new Date(moment).toISOString().replace('.000', '');
+      moment = zone === 'UTC' ? utc : withOffset(utc);
+    }
+    show();
+  };
+  for (const option of document.querySelectorAll('[name="zone"]')) {
+    option.addEventListener('change', () => choose(option.value));
+  }
+  choose(document.querySelector('[name="zone"]:checked').value);
 }
 
 /* Languages: English is the page itself, the others are files ---------------------------- */
@@ -69,7 +75,10 @@ const places = [
 const englishTitle = document.title;
 
 async function speak(name) {
-  const texts = name === 'en' ? {} : await (await fetch(`languages/${name}.json`)).json();
+  const texts =
+    name === 'en'
+      ? {}
+      : await (await fetch(`languages/${name}.json`, { cache: 'no-cache' })).json();
   for (const { item, property, key, english } of places) item[property] = texts[key] ?? english;
   document.title = texts.title ?? englishTitle;
   page.lang = language.value = name;

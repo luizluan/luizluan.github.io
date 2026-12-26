@@ -5,18 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#111618" />
-    <title>Luiz Luan, Senior Full Stack Developer (C#, .NET, Angular)</title>
+    <title>Luiz Luan | Full-stack software developer</title>
     <meta
       name="description"
-      content="Senior full stack developer in Brazil. Building web systems since 2016 with C#, .NET, ASP.NET Core, SQL Server, Angular and TypeScript."
+      content="Personal site of Luiz Luan, a full-stack software developer. Projects: LuanUI, components for five frameworks, and Pool Up, a Windows game rebuilt from its executable."
     />
     <link rel="canonical" href="https://luizluan.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://luizluan.github.io/" />
-    <meta property="og:title" content="Luiz Luan, Senior Full Stack Developer" />
+    <meta property="og:title" content="Luiz Luan | Full-stack software developer" />
     <meta
       property="og:description"
-      content="Building software from database to interface. C#, .NET, SQL Server and Angular."
+      content="Building things for the web, and rebuilding an old Windows game from its executable."
     />
     <meta property="og:image" content="https://luizluan.github.io/images/share.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -32,7 +32,7 @@
         "@type": "Person",
         "name": "Luiz Luan",
         "url": "https://luizluan.github.io/",
-        "jobTitle": "Senior Full Stack Developer",
+        "jobTitle": "Full-stack Software Developer",
         "knowsAbout": ["C#", ".NET", "ASP.NET Core", "SQL Server", "Angular", "TypeScript"],
         "sameAs": [
           "https://github.com/luizluan",
@@ -50,10 +50,10 @@
       <div class="wrap">
         <a class="name" href="#main">Luiz Luan</a>
         <nav aria-label="Sections" data-label="sections">
-          <a href="#about" data-text="nav.about">About</a>
           <a href="#projects" data-text="nav.projects">Projects</a>
           <a href="#experience" data-text="nav.experience">Experience</a>
           <a href="#stack" data-text="nav.stack">Stack</a>
+          <a href="#about" data-text="nav.about">About</a>
           <a href="#contact" data-text="nav.contact">Contact</a>
         </nav>
         <select id="language" aria-label="Language" data-label="language" hidden>
@@ -66,126 +66,171 @@
 
     <main id="main" tabindex="-1">
       <section class="hero wrap">
-        <p class="who">Luiz Luan <span data-text="hero.role">Senior Full Stack Developer</span></p>
-        <h1 data-text="hero.title">Building software from database to interface.</h1>
-        <div class="pitch">
-          <p data-text="hero.lead">
-            Ten years of business systems in C#, .NET and ASP.NET Core, with SQL Server underneath
-            and Angular and TypeScript on top.
+        <h1>Luiz Luan</h1>
+        <div class="intro">
+          <p class="statement" data-text="hero.title">
+            Full-stack software developer building things for the web.
           </p>
-          <p class="actions">
-            <a class="button" href="#contact" data-text="hero.contact">Get in touch</a>
-            <a class="link" href="https://github.com/luizluan">GitHub</a>
-            <a class="link" href="https://www.linkedin.com/in/luizluan/">LinkedIn</a>
-          </p>
-        </div>
-
-        <figure class="trace">
-          <figcaption data-text="trace.caption">
-            One appointment, four layers. Change the time in the last one and follow it back to the
-            database.
-          </figcaption>
-          <div class="layers">
-            <div class="layer">
-              <h2>SQL Server</h2>
-              <pre><code>SELECT Id, StartsAt
-FROM   Appointment
-
-Id    StartsAt
-1042  <b data-value="sql">2027-01-05 17:30</b></code></pre>
-            </div>
-            <div class="layer">
-              <h2>C#</h2>
-              <pre><code>public record Appointment(
-  int Id,
-  DateTimeOffset? StartsAt);
-
-// <b data-value="csharp">2027-01-05 17:30 +00:00</b></code></pre>
-            </div>
-            <div class="layer">
-              <h2>JSON</h2>
-              <pre><code>{
-  "id": 1042,
-  "startsAt":
-    <b data-value="json">"2027-01-05T17:30:00Z"</b>
-}</code></pre>
-            </div>
-            <div class="layer">
-              <h2 data-text="trace.interface">Interface</h2>
-              <label for="moment" data-text="trace.label">Appointment</label>
-              <div class="field"><lu-date-time-input input-id="moment"></lu-date-time-input></div>
-              <p><span data-text="trace.zone">Shown in the time of</span> <b id="zone">UTC</b></p>
-            </div>
+          <div>
+            <p data-text="hero.lead">
+              I have been at it since 2016, mostly with C#, .NET, SQL Server and Angular. On my own
+              time I build a component library and bring an old Windows game back from its
+              executable.
+            </p>
+            <p class="actions">
+              <a class="link" href="https://github.com/luizluan">GitHub</a>
+              <a class="link" href="https://www.linkedin.com/in/luizluan/">LinkedIn</a>
+              <a class="link" href="https://x.com/luizluan">X</a>
+            </p>
           </div>
-        </figure>
-      </section>
-
-      <section class="about wrap" id="about">
-        <h2 data-text="about.title">About</h2>
-        <p class="statement" data-text="about.statement">
-          I have been building web systems professionally since 2016: the tables, the API and the
-          screen someone uses all day.
-        </p>
-        <div class="prose">
-          <p data-text="about.work">
-            Most of it has been business software, where the rules are complicated, part of the code
-            is old and people need it working on Monday morning. I am at home in all of that, from
-            modelling the data to fixing a form that misbehaves on a phone.
-          </p>
-          <p data-text="about.problems">
-            The part I like best is the problem nobody can explain yet: reading unfamiliar code,
-            finding the actual cause and changing it without breaking what already works. My side
-            projects are that same habit, taken further.
-          </p>
-          <p data-text="about.base">
-            I am based in Brazil (UTC−3) and have a degree in Computer Science.
-          </p>
         </div>
       </section>
 
       <section id="projects" aria-labelledby="projects-title">
-        <h2 class="wrap" id="projects-title" data-text="projects.title">Projects</h2>
+        <div class="wrap index">
+          <h2 id="projects-title" data-text="projects.title">Projects</h2>
+          <a class="to-luanui" href="#luanui"
+            ><strong>LuanUI</strong>
+            <span data-text="index.luanui">Components for five frameworks</span></a
+          >
+          <a class="to-pool" href="#pool-up"
+            ><strong>Pool Up</strong>
+            <span data-text="index.pool">A Windows game, rebuilt from its executable</span></a
+          >
+        </div>
 
-        <article class="pool">
+        <article class="project luanui" id="luanui">
+          <div class="wrap">
+            <header>
+              <h3>LuanUI</h3>
+              <p class="statement" data-text="luanui.summary">
+                Interface components, written once and compiled for five frameworks.
+              </p>
+            </header>
+
+            <div class="demo">
+              <div>
+                <h4 data-text="demo.title">Try it: this is the real component</h4>
+                <label for="demo" data-text="demo.label">Starts at</label>
+                <div class="field"><lu-date-time-input input-id="demo"></lu-date-time-input></div>
+                <fieldset>
+                  <legend data-text="demo.zone">Deliver the value in</legend>
+                  <label><input type="radio" name="zone" value="UTC" checked /> UTC</label>
+                  <label
+                    ><input type="radio" name="zone" value="local" />
+                    <span data-text="demo.local">Local time</span></label
+                  >
+                </fieldset>
+                <p class="received">
+                  <span data-text="demo.received">Your code receives</span>
+                  <output for="demo">2027-01-05T17:30:00Z</output>
+                </p>
+              </div>
+              <div>
+                <h4 data-text="demo.react">The same field in React</h4>
+                <pre tabindex="0"><code>&lt;DateTimeInput
+  value={startsAt}
+  picker={calendar()}
+  outputZone="<b id="zone-option">UTC</b>"
+  onChange={save}
+/&gt;</code></pre>
+              </div>
+            </div>
+
+            <div class="story">
+              <div class="shots">
+                <img
+                  src="images/luanui-calendar.webp"
+                  width="306"
+                  height="393"
+                  loading="lazy"
+                  alt="LuanUI calendar with a day selected and a field for the time"
+                  data-alt="luanui.calendar"
+                />
+                <img
+                  src="images/luanui-wheels.webp"
+                  width="390"
+                  height="290"
+                  loading="lazy"
+                  alt="LuanUI touch wheels for day, month, year and time, as shown on a phone"
+                  data-alt="luanui.wheels"
+                />
+              </div>
+              <div class="prose">
+                <p data-text="luanui.what">
+                  An open source library with a single source for Angular, React, Vue, Svelte and
+                  Web Components. It only builds what the browser does not already do well, starting
+                  with dates.
+                </p>
+                <h4 data-text="challenge">The hard part</h4>
+                <p data-text="luanui.how">
+                  Five frameworks do not behave alike, and a date is easy to get wrong. The same
+                  scenarios run in all five and in three browser engines, and time zones are never
+                  guessed: you say how a value arrives, how it is shown and how it leaves.
+                </p>
+                <h4 data-text="built">Built with</h4>
+                <p>TypeScript, Mitosis, Vite, Vitest, Playwright</p>
+                <h4 data-text="state">Where it stands</h4>
+                <p data-text="luanui.status">
+                  Early days. The date and the date and time inputs work, and are not on npm yet.
+                </p>
+                <p class="actions">
+                  <a class="button" href="https://luanui.github.io/" data-text="luanui.try"
+                    >See the components</a
+                  >
+                  <a class="link" href="https://github.com/luanui/luanui" data-text="code"
+                    >Source code</a
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project pool" id="pool-up">
           <div class="wrap">
             <header>
               <h3>Pool Up</h3>
               <p class="statement" data-text="pool.summary">
-                Rebuilding an old Windows game from its executable.
+                An old Windows game, rebuilt from its executable.
               </p>
             </header>
-            <img
-              src="images/pool-up.webp"
-              width="1209"
-              height="652"
-              loading="lazy"
-              alt="The game: a red pool table seen from above, with the balls racked and the cue aiming at the white ball"
-              data-alt="pool.image"
-            />
-            <div class="prose">
-              <p data-text="pool.what">
-                Pool 'm Up is an old freeware pool game for Windows. I am recovering it from the
-                original x86 executable and rewriting it as a single C++20 core that compiles for
-                Windows and, through WebAssembly, for the browser.
-              </p>
-              <p class="status" data-text="pool.status">
-                Work in progress. The prototype is playable. The recovered physics and rules have
-                tests, but still have to be compared side by side with the original.
-              </p>
-              <p class="actions">
-                <a class="button" href="https://luizluan.github.io/pool-up/" data-text="pool.play"
-                  >Open in the browser</a
-                >
-                <a class="link" href="https://github.com/luizluan/pool-up" data-text="code"
-                  >Source code</a
-                >
-              </p>
-              <p class="note" data-text="pool.copy">
-                The game itself is not included: you load your own copy, and it stays on your
-                computer.
-              </p>
+            <div class="story">
+              <img
+                src="images/pool-up.webp"
+                width="1209"
+                height="652"
+                loading="lazy"
+                alt="The game: a red pool table seen from above, with the balls racked and the cue aiming at the white ball"
+                data-alt="pool.image"
+              />
+              <div class="prose">
+                <p data-text="pool.what">
+                  Pool 'm Up is an old freeware pool game for Windows. I am recovering it from the
+                  original x86 executable and rewriting it as a single C++20 core that compiles for
+                  Windows and, through WebAssembly, for the browser.
+                </p>
+                <h4 data-text="built">Built with</h4>
+                <p>C++20, WebAssembly, Emscripten, CMake, Ghidra</p>
+                <h4 data-text="state">Where it stands</h4>
+                <p data-text="pool.status">
+                  The prototype is playable. The recovered physics and rules have tests, but still
+                  have to be compared side by side with the original.
+                </p>
+                <p class="actions">
+                  <a class="button" href="https://luizluan.github.io/pool-up/" data-text="pool.play"
+                    >Open in the browser</a
+                  >
+                  <a class="link" href="https://github.com/luizluan/pool-up" data-text="code"
+                    >Source code</a
+                  >
+                </p>
+                <p class="note" data-text="pool.copy">
+                  The game itself is not included: you load your own copy, and it stays on your
+                  computer.
+                </p>
+              </div>
             </div>
-
             <ol class="challenges">
               <li>
                 <h4 data-text="pool.find.title">Finding the game in the binary</h4>
@@ -211,11 +256,10 @@ Id    StartsAt
                 </p>
               </li>
             </ol>
-
             <figure class="compare">
               <figcaption data-text="pool.compare">
-                One recovered function: it turns the force on a ball into velocity. Point at a line
-                to see its pair.
+                One recovered function: it turns the force on a ball into velocity. Point at a line,
+                or tap it, to see its pair.
               </figcaption>
               <div>
                 <h4 data-text="pool.before">Recovered from the executable, at 0x415710</h4>
@@ -236,95 +280,25 @@ Id    StartsAt
             </figure>
           </div>
         </article>
-
-        <article class="luanui wrap">
-          <div class="shots">
-            <img
-              src="images/luanui-calendar.webp"
-              width="306"
-              height="393"
-              loading="lazy"
-              alt="LuanUI calendar with a day selected and a field for the time"
-              data-alt="luanui.calendar"
-            />
-            <img
-              src="images/luanui-wheels.webp"
-              width="390"
-              height="290"
-              loading="lazy"
-              alt="LuanUI touch wheels for day, month, year and time, as shown on a phone"
-              data-alt="luanui.wheels"
-            />
-          </div>
-          <div>
-            <h3>LuanUI</h3>
-            <p class="statement" data-text="luanui.summary">One source, five frameworks.</p>
-            <div class="prose">
-              <p data-text="luanui.what">
-                An open source library of interface components. Each one is written once and
-                compiled for Angular, React, Vue, Svelte and Web Components. The date field at the
-                top of this page is one of them.
-              </p>
-              <p data-text="luanui.how">
-                Time zones are never guessed: you say how a value arrives, how it is shown and how
-                it leaves. Every behaviour is tested in the five frameworks and in three browser
-                engines, and nothing from third parties is delivered with it.
-              </p>
-              <p class="status" data-text="luanui.status">
-                Early days. The date and the date and time inputs work, and are not on npm yet.
-              </p>
-              <p class="actions">
-                <a class="button" href="https://luanui.github.io/" data-text="luanui.try"
-                  >Try the components</a
-                >
-                <a class="link" href="https://github.com/luanui/luanui" data-text="code"
-                  >Source code</a
-                >
-              </p>
-            </div>
-          </div>
-        </article>
       </section>
 
       <section class="experience wrap" id="experience">
         <h2 data-text="experience.title">Experience</h2>
         <p class="statement" data-text="experience.statement">
-          Ten years, mostly on systems that other people's work depends on.
+          About ten years of full-stack work, mostly on systems other people's work depends on.
         </p>
-        <ul class="rows">
-          <li>
-            <h3 data-text="experience.medical.title">Medical scheduling</h3>
-            <p data-text="experience.medical.text">
-              Systems for booking and managing appointments, where a wrong time is a real problem
-              for someone. It is a good part of why I take dates and time zones seriously.
-            </p>
-          </li>
-          <li>
-            <h3 data-text="experience.tax.title">Tax platforms and marketplaces</h3>
-            <p data-text="experience.tax.text">
-              Fiscal platforms and marketplaces, and software that issues Brazilian electronic tax
-              documents: invoices (NF-e), freight (CT-e) and cargo manifests (MDF-e).
-            </p>
-          </li>
-          <li>
-            <h3 data-text="experience.business.title">Corporate web systems</h3>
-            <p data-text="experience.business.text">
-              Full stack work with ASP.NET, Web API, Entity Framework, SQL Server and Angular. Also
-              the less glamorous side: new features and reports in a legacy ERP.
-            </p>
-          </li>
-          <li>
-            <h3 data-text="experience.team.title">Technical coordination</h3>
-            <p data-text="experience.team.text">
-              Coordinating technical work with the team while still writing code alongside it.
-            </p>
-          </li>
-        </ul>
-        <p class="actions">
-          <a class="link" href="https://www.linkedin.com/in/luizluan/" data-text="experience.more"
-            >Full history on LinkedIn</a
-          >
-        </p>
+        <div class="prose">
+          <p data-text="experience.where">
+            Medical scheduling, tax platforms and marketplaces, and corporate web systems, including
+            software that issues Brazilian electronic tax documents. Some of it was new, some of it
+            was legacy code.
+          </p>
+          <p data-text="experience.how">
+            What runs through all of it is making the pieces fit: a table, an API and a screen that
+            agree about the same value. I have also coordinated technical work along the way,
+            without giving up writing code.
+          </p>
+        </div>
       </section>
 
       <section class="stack wrap" id="stack">
@@ -332,7 +306,7 @@ Id    StartsAt
         <dl>
           <div>
             <dt data-text="stack.backend">Backend</dt>
-            <dd>C#, .NET, ASP.NET Core, Node.js</dd>
+            <dd>C#, .NET, ASP.NET, Node.js</dd>
           </div>
           <div>
             <dt data-text="stack.frontend">Frontend</dt>
@@ -344,23 +318,36 @@ Id    StartsAt
           </div>
           <div>
             <dt data-text="stack.projects">In my projects</dt>
-            <dd>C++20, WebAssembly, CMake, Mitosis, GitHub Actions</dd>
+            <dd>C++20, WebAssembly, CMake, Mitosis</dd>
           </div>
         </dl>
       </section>
 
-      <section class="contact" id="contact">
-        <div class="wrap">
-          <h2 data-text="contact.title">Up for a chat?</h2>
+      <section class="about wrap" id="about">
+        <h2 data-text="about.title">About</h2>
+        <p class="statement" data-text="about.statement">
+          I like taking software apart to see how it works.
+        </p>
+        <div class="prose">
+          <p data-text="about.why">
+            That is how I ended up rebuilding a pool game one function at a time, and how a date
+            field turned into a library. What keeps me interested is the problem nobody can explain
+            yet: reading unfamiliar code, finding the actual cause and changing it without breaking
+            what already works.
+          </p>
+          <p data-text="about.base">I live in Brazil and have a degree in Computer Science.</p>
+        </div>
+      </section>
+
+      <section class="contact wrap" id="contact">
+        <h2 data-text="contact.title">Up for a chat?</h2>
+        <div>
           <p data-text="contact.text">
             About software, one of these projects or a bug that makes no sense. No strings attached.
           </p>
           <p class="actions">
-            <a class="button" href="https://www.linkedin.com/in/luizluan/" data-text="contact.write"
+            <a class="link" href="https://www.linkedin.com/in/luizluan/" data-text="contact.write"
               >Write to me on LinkedIn</a
-            >
-            <a class="link" href="https://github.com/luizluan" data-text="contact.github"
-              >See my GitHub</a
             >
           </p>
         </div>
