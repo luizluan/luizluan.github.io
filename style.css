@@ -319,7 +319,7 @@ h2 {
   padding-block: clamp(3.5rem, 8vw, 7.5rem);
   background: var(--room);
   color: var(--text);
-  scroll-margin-top: 4rem;
+  scroll-margin-top: -1rem;
 }
 .project > .wrap {
   display: grid;
