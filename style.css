@@ -82,7 +82,7 @@ a {
   outline: 2px solid var(--mark);
   outline-offset: 3px;
 }
-main:focus {
+[tabindex='-1']:focus {
   outline: 0;
 }
 pre {

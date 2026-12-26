@@ -100,6 +100,22 @@ const saved = remember();
 if (saved && saved !== 'en' && [...language.options].some((option) => option.value === saved))
   speak(saved);
 
+/* Links inside the page, without a # in the address -------------------------------------- */
+
+addEventListener('click', (event) => {
+  const link = event.target.closest?.('a[href^="#"]');
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const target = document.querySelector(link.hash);
+  event.preventDefault();
+  target.scrollIntoView();
+  // The keyboard and the screen reader continue from there.
+  target.tabIndex = -1;
+  target.focus({ preventScroll: true });
+});
+addEventListener('load', () => {
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+});
+
 /* The section being read ----------------------------------------------------------------- */
 
 const links = [...document.querySelectorAll('.top nav a')];
