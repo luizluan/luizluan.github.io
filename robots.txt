@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luizluan.github.io/sitemap.xml
