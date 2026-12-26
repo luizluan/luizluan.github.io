@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0c1312" />
+    <title>Luiz Luan, senior full stack developer</title>
+    <meta
+      name="description"
+      content="Senior full stack developer: C#, .NET, SQL Server, Angular and Azure. Projects: LuanUI and Pool Up."
+    />
+    <meta property="og:title" content="Luiz Luan" />
+    <meta property="og:description" content="Full stack developer. LuanUI and Pool Up." />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237cc0e4'/%3E%3Cpath d='M8 7v18h7M18 7v18h7' fill='none' stroke='%230c1312' stroke-width='3.5'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="luanui.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-lu-theme="dark">
+    <main id="desk">
+      <section class="intro">
+        <h1>Luiz Luan</h1>
+        <p class="role" data-text="role">Senior full stack developer</p>
+        <p class="lead" data-text="lead">
+          I build web systems from the database to the screen, with C#, .NET, SQL Server, Angular
+          and Azure.
+        </p>
+        <p class="lead" data-text="path">
+          I graduated in Computer Science in 2013 and have worked in the field since 2016.
+        </p>
+        <ul class="people" data-label="social" aria-label="Find me">
+          <li><a href="https://www.linkedin.com/in/luizluan/">LinkedIn</a></li>
+          <li><a href="https://github.com/luizluan">GitHub</a></li>
+          <li><a href="https://x.com/luizluan">X</a></li>
+          <li><a href="https://www.instagram.com/luizluan7/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/luiz.luan">Facebook</a></li>
+        </ul>
+      </section>
+
+      <section class="window" id="luanui" aria-labelledby="luanui-title" tabindex="-1">
+        <div class="bar">
+          <h2 id="luanui-title">LuanUI</h2>
+          <button type="button" class="minimize"></button>
+        </div>
+        <div class="content">
+          <p data-text="luanui">
+            My open source library of interface components. Each one is written once and works in
+            React, Vue, Svelte, Angular and Web Components.
+          </p>
+          <div class="try">
+            <label for="moment" data-text="try">Try the date and time input</label>
+            <lu-date-time-input input-id="moment"></lu-date-time-input>
+            <p class="value">
+              <span data-text="delivered">What the application receives, in UTC:</span>
+              <output for="moment"></output>
+            </p>
+          </div>
+          <p class="links">
+            <a href="https://luanui.github.io/" data-text="components">See the components</a>
+            <a href="https://github.com/luanui/luanui" data-text="code">See the code</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="window" id="pool-up" aria-labelledby="pool-up-title" tabindex="-1">
+        <div class="bar">
+          <h2 id="pool-up-title">Pool Up</h2>
+          <button type="button" class="minimize"></button>
+        </div>
+        <img
+          src="pool-up.jpg"
+          width="1209"
+          height="652"
+          data-alt="shot"
+          alt="Red pool table with the balls racked"
+        />
+        <div class="content">
+          <p data-text="pool">
+            A side project: an old freeware pool game for Windows, rewritten in C++20 to run in the
+            browser too. The prototype is playable with your own copy of the game.
+          </p>
+          <p class="links">
+            <a href="https://luizluan.github.io/pool-up/" data-text="play">Play in the browser</a>
+            <a href="https://github.com/luizluan/pool-up" data-text="code">See the code</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="tasks">
+      <nav data-label="windows" aria-label="Windows">
+        <button type="button" value="luanui">LuanUI</button>
+        <button type="button" value="pool-up">Pool Up</button>
+      </nav>
+      <select id="language" data-label="language" aria-label="Language">
+        <option value="en" lang="en">English</option>
+        <option value="pt-BR" lang="pt-BR">Português</option>
+        <option value="es" lang="es">Español</option>
+      </select>
+      <time id="clock"></time>
+    </footer>
+
+    <script src="desk.js"></script>
+    <script type="module" src="try.js"></script>
+  </body>
+</html>
