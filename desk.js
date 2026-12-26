@@ -3,8 +3,8 @@ const texts = {
   en: {
     title: 'Luiz Luan, senior full stack developer',
     role: 'Senior full stack developer',
-    lead: 'I build web systems from the database to the screen, with C#, .NET, SQL Server, Angular and Azure.',
-    path: 'I graduated in Computer Science {graduated} years ago and have worked in the field for {working}.',
+    lead: 'Dev since 2016. I build the whole system, from the database to the screen.',
+    path: 'I have worked on ERPs, electronic invoicing, legacy systems and web applications. Day to day I use C#, .NET, SQL Server, Angular and Azure. I have a degree in Computer Science.',
     luanui:
       'My open source library of interface components. Each one is written once and works in React, Vue, Svelte, Angular and Web Components.',
     try: 'Try the date and time input',
@@ -23,8 +23,8 @@ const texts = {
   'pt-BR': {
     title: 'Luiz Luan, desenvolvedor full stack sênior',
     role: 'Desenvolvedor full stack sênior',
-    lead: 'Desenvolvo sistemas web do banco de dados à tela, com C#, .NET, SQL Server, Angular e Azure.',
-    path: 'Formado em Ciência da Computação há {graduated} anos, trabalho na área há {working}.',
+    lead: 'Dev desde 2016. Faço o sistema inteiro, do banco de dados à tela.',
+    path: 'Tenho experiência com ERP, emissão de nota fiscal, sistemas legados e aplicações web. No dia a dia, uso C#, .NET, SQL Server, Angular e Azure. Sou formado em Ciência da Computação.',
     luanui:
       'Minha biblioteca de componentes de interface, de código aberto. Cada um é escrito uma vez e funciona em React, Vue, Svelte, Angular e Web Components.',
     try: 'Experimente o campo de data e hora',
@@ -43,8 +43,8 @@ const texts = {
   es: {
     title: 'Luiz Luan, desarrollador full stack sénior',
     role: 'Desarrollador full stack sénior',
-    lead: 'Desarrollo sistemas web de la base de datos a la pantalla, con C#, .NET, SQL Server, Angular y Azure.',
-    path: 'Me gradué en Ciencias de la Computación hace {graduated} años y trabajo en el área desde hace {working}.',
+    lead: 'Dev desde 2016. Hago el sistema completo, de la base de datos a la pantalla.',
+    path: 'Tengo experiencia con ERP, facturación electrónica, sistemas heredados y aplicaciones web. En el día a día uso C#, .NET, SQL Server, Angular y Azure. Soy graduado en Ciencias de la Computación.',
     luanui:
       'Mi biblioteca de componentes de interfaz, de código abierto. Cada uno se escribe una vez y funciona en React, Vue, Svelte, Angular y Web Components.',
     try: 'Prueba el campo de fecha y hora',
@@ -91,17 +91,8 @@ function tick() {
   });
 }
 
-/** Whole years since a month, with January as 0. */
-function yearsSince(year, month) {
-  const now = new Date();
-  return now.getFullYear() - year - (now.getMonth() < month ? 1 : 0);
-}
-
 function speak(name) {
-  const text = { ...texts[name] };
-  text.path = text.path
-    .replace('{graduated}', yearsSince(2013, 11))
-    .replace('{working}', yearsSince(2016, 3));
+  const text = texts[name];
   page.lang = language.value = name;
   document.title = text.title;
   for (const item of document.querySelectorAll('[data-text]'))
