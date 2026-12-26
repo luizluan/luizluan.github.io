@@ -5,19 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#111618" />
-    <title>Luiz Luan | Full-stack software developer</title>
+    <title>Luiz Luan | Personal projects</title>
     <meta
       name="description"
-      content="Luiz Luan, full-stack software developer. I'm building LuanUI, a component library for five frameworks, and rebuilding Pool Up, an old Windows game, from its .exe."
+      content="Personal projects of Luiz Luan, a full-stack developer from Brazil: LuanUI, components for five frameworks, and Pool Up, an old Windows game being rebuilt from its .exe."
     />
     <link rel="canonical" href="https://luizluan.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://luizluan.github.io/" />
-    <meta property="og:title" content="Luiz Luan | Full-stack software developer" />
-    <meta
-      property="og:description"
-      content="Building things for the web, and rebuilding an old Windows pool game from its .exe."
-    />
+    <meta property="og:title" content="Luiz Luan" />
+    <meta property="og:description" content="My personal projects: LuanUI and Pool Up." />
     <meta property="og:image" content="https://luizluan.github.io/images/share.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -33,7 +30,6 @@
         "name": "Luiz Luan",
         "url": "https://luizluan.github.io/",
         "jobTitle": "Full-stack Software Developer",
-        "knowsAbout": ["C#", ".NET", "ASP.NET Core", "SQL Server", "Angular", "TypeScript"],
         "sameAs": [
           "https://github.com/luizluan",
           "https://www.linkedin.com/in/luizluan/",
@@ -50,11 +46,9 @@
       <div class="wrap">
         <a class="name" href="#main">Luiz Luan</a>
         <nav aria-label="Sections" data-label="sections">
-          <a href="#projects" data-text="nav.projects">Projects</a>
-          <a href="#experience" data-text="nav.experience">Experience</a>
-          <a href="#stack" data-text="nav.stack">Stack</a>
+          <a href="#luanui">LuanUI</a>
+          <a href="#pool-up">Pool Up</a>
           <a href="#about" data-text="nav.about">About</a>
-          <a href="#contact" data-text="nav.contact">Contact</a>
         </nav>
         <select id="language" aria-label="Language" data-label="language" hidden>
           <option value="en" lang="en">English</option>
@@ -67,22 +61,14 @@
     <main id="main" tabindex="-1">
       <section class="hero wrap">
         <h1>Luiz Luan</h1>
-        <div class="intro">
-          <p class="statement" data-text="hero.title">
-            Full-stack software developer building things for the web.
-          </p>
-          <div>
-            <p data-text="hero.lead">
-              I've been doing this since 2016, mostly with C#, .NET, SQL Server and Angular. In my
-              spare time I'm building a component library and bringing an old Windows game back.
-            </p>
-            <p class="actions">
-              <a class="link" href="https://github.com/luizluan">GitHub</a>
-              <a class="link" href="https://www.linkedin.com/in/luizluan/">LinkedIn</a>
-              <a class="link" href="https://x.com/luizluan">X</a>
-            </p>
-          </div>
-        </div>
+        <p class="statement" data-text="hero.title">
+          Full-stack developer from Brazil. These are my personal projects.
+        </p>
+        <p class="actions">
+          <a class="link" href="https://github.com/luizluan">GitHub</a>
+          <a class="link" href="https://www.linkedin.com/in/luizluan/">LinkedIn</a>
+          <a class="link" href="https://x.com/luizluan">X</a>
+        </p>
       </section>
 
       <section id="projects" aria-labelledby="projects-title">
@@ -279,53 +265,6 @@
         </article>
       </section>
 
-      <section class="experience wrap" id="experience">
-        <h2 data-text="experience.title">Experience</h2>
-        <p class="statement" data-text="experience.statement">
-          About ten years of full-stack work, mostly on business systems.
-        </p>
-        <div class="prose">
-          <p data-text="experience.where">
-            I've worked on medical scheduling, tax platforms and marketplaces, and corporate web
-            systems. That includes software that issues Brazilian electronic invoices. Some of it
-            was new, some of it was legacy.
-          </p>
-          <p data-text="experience.how">
-            I usually work on the whole thing: database, API and screen. I've worked with teams from
-            several countries, and I've coordinated technical work too, but I still write code.
-          </p>
-          <p data-text="experience.ai">
-            I've also worked with AI, building agents with Python and LiteLLM.
-          </p>
-        </div>
-      </section>
-
-      <section class="stack wrap" id="stack">
-        <h2 data-text="stack.title">Technologies</h2>
-        <dl>
-          <div>
-            <dt data-text="stack.backend">Backend</dt>
-            <dd>C#, .NET, ASP.NET, Node.js</dd>
-          </div>
-          <div>
-            <dt data-text="stack.frontend">Frontend</dt>
-            <dd>Angular, TypeScript, JavaScript, HTML, CSS</dd>
-          </div>
-          <div>
-            <dt data-text="stack.data">Data</dt>
-            <dd>SQL Server, Entity Framework</dd>
-          </div>
-          <div>
-            <dt data-text="stack.ai">AI agents</dt>
-            <dd>Python, LiteLLM</dd>
-          </div>
-          <div>
-            <dt data-text="stack.projects">In my projects</dt>
-            <dd>C++20, WebAssembly, CMake, Mitosis</dd>
-          </div>
-        </dl>
-      </section>
-
       <section class="about wrap" id="about">
         <h2 data-text="about.title">About</h2>
         <p class="statement" data-text="about.statement">
@@ -334,23 +273,17 @@
         <div class="prose">
           <p data-text="about.why">
             That's pretty much how the pool game started. LuanUI began as a date field and kept
-            growing. I also enjoy bugs that make no sense at first, and reading old code until they
-            do.
+            growing.
           </p>
-          <p data-text="about.base">I live in Brazil and studied Computer Science.</p>
-        </div>
-      </section>
-
-      <section class="contact wrap" id="contact">
-        <h2 data-text="contact.title">Up for a chat?</h2>
-        <div>
-          <p data-text="contact.text">
-            If you want to talk about software or ask about one of the projects, drop me a message.
+          <p data-text="about.work">
+            I studied Computer Science and have been a developer since 2016, mostly with C#, .NET,
+            SQL Server and Angular. I've worked on medical scheduling, tax software and other
+            business systems, with teams from several countries. I've also built AI agents with
+            Python and LiteLLM.
           </p>
-          <p class="actions">
-            <a class="link" href="https://www.linkedin.com/in/luizluan/" data-text="contact.write"
-              >Message me on LinkedIn</a
-            >
+          <p data-text="about.chat">
+            If you want to talk about software or one of the projects, send me a message on
+            LinkedIn.
           </p>
         </div>
       </section>
@@ -359,6 +292,8 @@
     <footer class="wrap">
       <p>Luiz Luan</p>
       <ul>
+        <li><a href="https://www.linkedin.com/in/luizluan/">LinkedIn</a></li>
+        <li><a href="https://github.com/luizluan">GitHub</a></li>
         <li><a href="https://x.com/luizluan">X</a></li>
         <li><a href="https://www.instagram.com/luizluan7/">Instagram</a></li>
         <li><a href="https://www.facebook.com/luiz.luan">Facebook</a></li>

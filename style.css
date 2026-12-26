@@ -222,29 +222,23 @@ h3,
   color: var(--text);
 }
 
-/* Hero: the name takes the whole line */
+/* Hero */
 .hero {
-  padding-block: clamp(2rem, 5vw, 4rem) clamp(3.5rem, 8vw, 7rem);
+  padding-block: clamp(3rem, 7vw, 6rem) clamp(3rem, 6vw, 5rem);
 }
 h1 {
-  margin-left: -0.05em;
-  font-size: min(19.8vw, 17.1rem);
+  margin-left: -0.03em;
+  font-size: clamp(2.75rem, 6.4vw, 5.25rem);
   font-weight: 600;
   line-height: 1;
-  letter-spacing: -0.055em;
-  white-space: nowrap;
+  letter-spacing: -0.045em;
 }
-.intro {
-  display: grid;
-  gap: 1.75rem 3rem;
-  margin-top: clamp(1.5rem, 4vw, 3rem);
-}
-.intro > div {
-  max-width: 34rem;
-  color: var(--soft);
-}
-.intro .actions {
+.hero .statement {
   margin-top: 1rem;
+  max-width: 24ch;
+}
+.hero .actions {
+  margin-top: 1.25rem;
 }
 
 /* The date field keeps its place while it loads */
@@ -256,22 +250,18 @@ h1 {
   width: 100%;
 }
 
-/* Titles of the sections */
+/* About */
 h2 {
   margin-bottom: 1.5rem;
   color: var(--soft);
   font-size: 1.125rem;
   font-weight: 600;
 }
-.experience,
-.stack,
-.about,
-.contact {
-  padding-top: var(--section);
+.about {
+  padding-block: var(--section);
   /* The menu goes to the title, not to the space above it. */
   scroll-margin-top: calc(var(--section) * -0.7);
 }
-.experience .prose,
 .about .prose {
   margin-top: 2rem;
 }
@@ -490,45 +480,6 @@ h4 {
   color: var(--mark);
 }
 
-/* Technologies: rows, not cards */
-.stack dl > div {
-  display: grid;
-  gap: 0.25rem 3rem;
-  padding-block: 1.5rem;
-  border-top: 1px solid var(--line);
-}
-.stack dt {
-  color: var(--soft);
-}
-.stack dd {
-  font-size: clamp(1.25rem, 2.3vw, 1.875rem);
-  font-stretch: 108%;
-  font-weight: 500;
-  line-height: 1.35;
-  letter-spacing: -0.015em;
-}
-
-/* Contact */
-.contact {
-  display: grid;
-  gap: 1rem 3rem;
-  padding-bottom: var(--section);
-}
-.contact h2 {
-  margin: 0;
-  color: var(--text);
-  font-size: clamp(1.75rem, 3.6vw, 3rem);
-  line-height: 1.1;
-  letter-spacing: -0.03em;
-}
-.contact p {
-  max-width: 34rem;
-  color: var(--soft);
-}
-.contact .actions {
-  margin-top: 0.75rem;
-  color: var(--text);
-}
 body > footer {
   border-top: 1px solid var(--line);
   display: flex;
@@ -550,6 +501,9 @@ body > footer a:hover {
 
 /* Small screens: the menu goes to a second line and the bar scrolls away */
 @media (max-width: 47.99rem) {
+  .index strong {
+    flex-basis: 100%;
+  }
   html {
     scroll-padding-top: 0;
   }
@@ -584,17 +538,9 @@ body > footer a:hover {
   .challenges {
     grid-template-columns: repeat(3, 1fr);
   }
-  .stack dl > div,
-  .contact {
-    grid-template-columns: 5fr 7fr;
-    align-items: baseline;
-  }
 }
 
 @media (min-width: 64rem) {
-  .intro {
-    grid-template-columns: 7fr 5fr;
-  }
   .luanui .story,
   .pool .story {
     grid-template-columns: 7fr 5fr;
@@ -605,20 +551,14 @@ body > footer a:hover {
   .compare figcaption {
     grid-column: 1 / -1;
   }
-  .contact {
-    grid-template-columns: 7fr 5fr;
-  }
-  .experience,
   .about {
     display: grid;
     grid-template-columns: 7fr 5fr;
     gap: 0 3rem;
   }
-  .experience h2,
   .about h2 {
     grid-column: 1 / -1;
   }
-  .experience .prose,
   .about .prose {
     margin-top: 0.5rem;
   }
